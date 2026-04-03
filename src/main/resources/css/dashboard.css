@@ -1,0 +1,103 @@
+/* General Background and Font */
+.root {
+    -fx-font-family: "Segoe UI", Helvetica, Arial, sans-serif;
+    -fx-background-color: #F4F7F6;
+}
+
+/* Style the ScrollPane to be invisible/clean */
+.scroll-pane {
+    -fx-background-color: transparent;
+    -fx-background: transparent;
+}
+.scroll-pane .viewport {
+    -fx-background-color: transparent;
+}
+
+/* Modern Text Fields */
+.text-field {
+    -fx-background-color: white;
+    -fx-border-color: #DCE1E4;
+    -fx-border-radius: 5;
+    -fx-padding: 8;
+}
+.text-field:focused {
+    -fx-border-color: #61345E; /* Your Purple */
+    -fx-border-width: 2;
+}
+
+/* The Project Cards - Hover Effect */
+.project-card {
+    -fx-cursor: hand;
+    -fx-transition: 0.3s;
+}
+.project-card:hover {
+    -fx-translate-y: -5; /* Lifts the card up slightly */
+    -fx-effect: dropshadow(three-pass-box, rgba(97, 52, 94, 0.2), 15, 0, 0, 8);
+}
+
+/* Professional Buttons */
+.button {
+    -fx-cursor: hand;
+}
+.nav-link {
+    /* Increase size and make bold */
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+
+    /* Colors and Background */
+    -fx-text-fill: white;
+    -fx-background-color: transparent;
+
+    /* Spacing and Alignment */
+    -fx-padding: 12 25 12 25;
+    -fx-alignment: CENTER_LEFT;
+
+    /* Make it feel like a button */
+    -fx-cursor: hand;
+}
+
+.nav-link:hover {
+    /* Slight background highlight so the user knows they are hovering */
+    -fx-background-color: rgba(255, 255, 255, 0.1);
+    -fx-background-radius: 10;
+
+    /* Optional: subtle glow effect */
+    -fx-effect: dropshadow(three-pass-box, rgba(255, 255, 255, 0.3), 10, 0, 0, 0);
+}
+.ai-button {
+    -fx-background-color: #61345E; /* Your theme purple */
+    -fx-text-fill: white;
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 50; /* Makes it a circle */
+    -fx-min-width: 60;
+    -fx-min-height: 60;
+    -fx-max-width: 60;
+    -fx-max-height: 60;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(three-pass-box, rgba(97, 52, 94, 0.4), 15, 0, 0, 5);
+}
+
+.ai-button:hover {
+    -fx-scale-x: 1.1;
+    -fx-scale-y: 1.1;
+    -fx-background-color: #7d4b79;
+}
+/* In dashboard.css */
+.nav-link {
+    -fx-background-color: transparent;
+    -fx-text-fill: white;
+    -fx-alignment: CENTER_LEFT;
+    -fx-font-size: 18px; /* Big and bold as you wanted */
+    -fx-font-weight: bold;
+}
+/* This is how the button looks when it is the current page */
+.nav-active {
+    -fx-background-color: white !important;
+    -fx-text-fill: #61345E !important; /* Your theme purple for the text */
+    -fx-background-radius: 5;
+}
+.active-nav-button {
+    -fx-background-color: rgba(255, 255, 255, 0.3) !important;
+    -fx-font-weight: bold;
+}

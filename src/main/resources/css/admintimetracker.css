@@ -1,0 +1,53 @@
+.root {
+    -fx-background-color: #f4f4f4;
+}
+
+.title {
+    -fx-font-size: 32px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #4b2a4a;
+}
+
+/* Stats Cards */
+.stat-card {
+    -fx-background-color: white;
+    -fx-background-radius: 10;
+    -fx-padding: 15 30;
+    -fx-alignment: center;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.1), 10, 0, 0, 5);
+    -fx-min-width: 180;
+}
+
+.stat-number {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #333;
+}
+
+/* --- TABLE HEADER STYLING --- */
+.table-view .column-header, .table-view .column-header .filler {
+    -fx-background-color: #61345E; /* Purple Background */
+    -fx-size: 40;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: white; /* White Text */
+    -fx-font-weight: bold;
+    -fx-alignment: CENTER;
+}
+
+/* --- ROW HIGHLIGHTING (Theme Matching) --- */
+.table-row-cell:highlighted-row {
+    -fx-background-color: #f3e5f5; /* Light Lavender/Purple */
+    -fx-background-insets: 0, 0 0 1 0;
+}
+
+/* Selected row (standard JavaFX) */
+.table-row-cell:selected {
+    -fx-background-color: #e1bee7;
+}
+
+/* Buttons */
+.excel-btn { -fx-background-color: #27ae60; -fx-text-fill: white; }
+.refresh-btn { -fx-background-color: #8e44ad; -fx-text-fill: white; }
+.filter-btn { -fx-background-color: #f1c40f; -fx-text-fill: #333; -fx-font-weight: bold; }

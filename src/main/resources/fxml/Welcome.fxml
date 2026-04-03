@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.effect.GaussianBlur?>
+
+<AnchorPane fx:id="rootPane"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="controller.WelcomeController"
+            stylesheets="@../css/welcome.css"
+minWidth="1000"
+minHeight="600">
+
+    <!-- Background image that RESIZES with window -->
+    <ImageView fx:id="bgImage"
+               AnchorPane.topAnchor="0"
+               AnchorPane.bottomAnchor="0"
+               AnchorPane.leftAnchor="0"
+               AnchorPane.rightAnchor="0"
+               preserveRatio="false">
+        <image>
+            <Image url="@../images/background.jpeg"/>
+        </image>
+        <effect>
+            <GaussianBlur radius="18"/>
+        </effect>
+    </ImageView>
+
+    <!-- Center content -->
+    <VBox alignment="CENTER" spacing="30"
+          AnchorPane.topAnchor="0"
+          AnchorPane.bottomAnchor="0"
+          AnchorPane.leftAnchor="0"
+          AnchorPane.rightAnchor="0">
+
+        <Label id="welcomeText" text="Welcome!" styleClass="title"/>
+
+        <HBox spacing="100" alignment="CENTER">
+
+            <VBox alignment="CENTER" spacing="10">
+                <ImageView fitHeight="150" fitWidth="150" pickOnBounds="true"
+                           onMouseClicked="#onAdminClick">
+                    <image>
+                        <Image url="@../images/admin3.jpeg"/>
+                    </image>
+                </ImageView>
+                <Label text="Admin" styleClass="role"/>
+            </VBox>
+
+            <VBox alignment="CENTER" spacing="10">
+                <ImageView fitHeight="150" fitWidth="150" pickOnBounds="true"
+                           onMouseClicked="#onUserClick">
+                    <image>
+                        <Image url="@../images/user3.jpeg"/>
+                    </image>
+                </ImageView>
+                <Label text="User" styleClass="role"/>
+            </VBox>
+
+        </HBox>
+
+    </VBox>
+
+</AnchorPane>

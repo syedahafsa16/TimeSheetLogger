@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.control.Label?>
+
+<StackPane fx:id="splashRoot" xmlns:fx="http://javafx.com/fxml/1"
+           fx:controller="controller.SplashController"
+           prefWidth="800" prefHeight="450"
+           style="-fx-background-color: #61345E;">
+
+    <!-- Optional: You can add static label if you want placeholder tagline in FXML -->
+    <Label fx:id="taglineLabel" text="TSL — Track StreamLine Lead"
+           style="-fx-text-fill: white; -fx-font-size: 20px; -fx-font-weight: bold;"
+           StackPane.alignment="BOTTOM_CENTER"
+           translateY="-40"/> <!-- adjust spacing from bottom -->
+
+    <Label fx:id="loadingLabel" text="Loading"
+           style="-fx-text-fill: white; -fx-font-size: 16px;"
+           StackPane.alignment="BOTTOM_CENTER"
+           translateY="-15"/> <!-- just above bottom -->
+
+</StackPane>

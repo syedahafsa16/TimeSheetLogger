@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="controller.AIAssistantController"
+            stylesheets="@/css/aiAssistant.css">
+
+    <top>
+        <HBox alignment="CENTER_LEFT" spacing="10" styleClass="ai-header">
+            <padding>
+                <Insets top="15" right="15" bottom="15" left="15"/>
+            </padding>
+            <Label text="🤖 TSL AI Assistant" styleClass="ai-title"/>
+        </HBox>
+    </top>
+
+    <center>
+        <ScrollPane fx:id="scrollPane" fitToWidth="true" styleClass="chat-scroll">
+            <content>
+                <VBox fx:id="chatBox" spacing="15">
+                    <padding>
+                        <Insets top="20" right="20" bottom="20" left="20"/>
+                    </padding>
+                </VBox>
+            </content>
+        </ScrollPane>
+    </center>
+
+    <bottom>
+        <HBox spacing="10" styleClass="input-area">
+            <padding>
+                <Insets top="15" right="15" bottom="15" left="15"/>
+            </padding>
+            <TextField fx:id="userInput"
+                       promptText="Ask something..."
+                       HBox.hgrow="ALWAYS"
+                       onAction="#handleSend"/>
+            <Button text="Send"
+                    fx:id="sendButton"
+                    onAction="#handleSend"/>
+        </HBox>
+    </bottom>
+
+</BorderPane>

@@ -1,0 +1,19 @@
+.title {
+    -fx-text-fill: white;
+    -fx-font-size: 100px;
+    -fx-font-weight: bold;
+
+}
+
+.role {
+    -fx-text-fill: white;
+    -fx-font-size: 30px;
+}
+#welcomeText{
+    -fx-font-size: 100px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+}
+.button, .hover-hand {
+    -fx-cursor: hand;
+}

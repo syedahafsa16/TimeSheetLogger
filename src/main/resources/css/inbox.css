@@ -1,0 +1,104 @@
+.root-container {
+    -fx-background-color: #F8F7FA;
+}
+
+/* Page titles */
+
+.page-heading {
+    -fx-text-fill: #61345E;
+    -fx-font-size: 32;
+    -fx-font-weight: 800;
+}
+
+.page-subheading {
+    -fx-text-fill: #7D6F7C;
+    -fx-font-size: 14;
+}
+
+/* Compose button */
+
+.compose-btn-modern {
+    -fx-background-color: #61345E;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 20;
+    -fx-padding: 10 25;
+}
+
+/* Search bar */
+
+.search-container{
+    -fx-background-color: white;
+    -fx-background-radius: 25;
+    -fx-border-color: #61345E;
+    -fx-border-radius: 25;
+}
+
+.search-field{
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-padding: 10 40 10 15;
+}
+
+/* Purple search icon */
+
+.search-icon-btn{
+    -fx-background-color: transparent;
+    -fx-text-fill: #61345E;
+    -fx-font-size: 16;
+    -fx-cursor: hand;
+}
+
+/* Mail card */
+
+.mail-card{
+    -fx-background-color: white;
+    -fx-background-radius: 12;
+    -fx-padding: 20;
+    -fx-border-color: #61345E;
+    -fx-border-radius: 12;
+    -fx-border-width: 1.2;
+}
+
+/* Dialog styling */
+
+.dialog-pane{
+    -fx-background-color: #F8F7FA;
+}
+
+/* Premium input fields (same as Profile UI) */
+
+.premium-field{
+    -fx-border-color: #61345E;
+    -fx-border-radius: 12;
+    -fx-background-radius: 12;
+    -fx-background-color: white;
+    -fx-padding: 12;
+}
+
+/* Message box */
+
+.premium-textarea{
+    -fx-border-color: #61345E;
+    -fx-border-radius: 12;
+    -fx-background-radius: 12;
+    -fx-background-color: white;
+}
+
+/* Send button */
+
+.dialog-purple-btn{
+    -fx-background-color: #61345E;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+/* Cancel button */
+
+.button:cancel{
+    -fx-background-color: white;
+    -fx-text-fill: #FF4D4D;
+    -fx-text-weight: bold;
+    -fx-border-color: #FF4D4D;
+    -fx-border-radius: 12;
+}

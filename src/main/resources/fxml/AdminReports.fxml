@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.chart.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<ScrollPane fitToWidth="true" style="-fx-background-color: #f9f9fb; -fx-background: #f9f9fb;" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.AdminReportsController">
+    <content>
+        <VBox spacing="25.0" style="-fx-background-color: #f9f9fb;" stylesheets="@../css/admin_reports.css">
+            <padding>
+                <Insets bottom="30.0" left="40.0" right="40.0" top="30.0" />
+            </padding>
+
+            <VBox spacing="5">
+                <Label fx:id="lblWelcome" style="-fx-font-size: 32px; -fx-font-weight: bold; -fx-text-fill: #61345E;" text="Welcome, Admin!" />
+                <Label fx:id="lblDate" style="-fx-text-fill: #8E8E93; -fx-font-size: 16px;" text="Friday, 06 March 2026" />
+            </VBox>
+
+            <VBox styleClass="search-container">
+                <children>
+                    <Label style="-fx-font-size: 18px; -fx-font-weight: bold; -fx-text-fill: #61345E; -fx-padding: 0 0 15 0;" text="Employee Search" />
+                    <HBox spacing="15" alignment="CENTER_LEFT">
+                        <TextField fx:id="searchField" HBox.hgrow="ALWAYS" promptText="Enter Employee Name or ID..." styleClass="search-input"/>
+                        <ComboBox fx:id="timePeriodCombo" prefWidth="200.0" styleClass="search-combo"/>
+                        <Button onAction="#handleSearch" text="Generate Report" styleClass="search-button"/>
+                    </HBox>
+                </children>
+            </VBox>
+
+            <VBox fx:id="reportContentArea" visible="false" managed="false" spacing="25.0">
+                <HBox spacing="25.0">
+                    <VBox styleClass="stat-card" HBox.hgrow="ALWAYS">
+                        <Label styleClass="stat-label" text="Total Shift Hours" />
+                        <Label fx:id="lblTotalHours" styleClass="stat-value" text="0.0 hrs" />
+                    </VBox>
+                    <VBox styleClass="stat-card" HBox.hgrow="ALWAYS">
+                        <Label styleClass="stat-label" text="Productivity Score" />
+                        <Label fx:id="lblProductivity" styleClass="stat-value" text="0%" />
+                    </VBox>
+                    <VBox styleClass="stat-card" HBox.hgrow="ALWAYS">
+                        <Label styleClass="stat-label" text="Active Projects" />
+                        <Label fx:id="lblActiveProjects" styleClass="stat-value" text="0" />
+                    </VBox>
+                </HBox>
+
+                <VBox styleClass="chart-container">
+                    <Label text="Work Distribution Trend" styleClass="chart-title"/>
+                    <BarChart fx:id="barChart" animated="false" legendVisible="false" prefHeight="350.0">
+                        <xAxis><CategoryAxis side="BOTTOM" /></xAxis>
+                        <yAxis><NumberAxis side="LEFT" /></yAxis>
+                    </BarChart>
+                </VBox>
+
+                <VBox styleClass="chart-container">
+                    <Label text="Project Allocation" styleClass="chart-title"/>
+                    <PieChart fx:id="projectsPieChart" prefHeight="350.0" />
+                </VBox>
+            </VBox>
+        </VBox>
+    </content>
+</ScrollPane>

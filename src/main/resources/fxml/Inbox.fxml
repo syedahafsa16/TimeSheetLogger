@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="controller.InboxController"
+            stylesheets="@/css/inbox.css"
+            styleClass="root-container">
+
+    <center>
+
+        <VBox spacing="20">
+
+            <padding>
+                <Insets top="35" right="50" bottom="35" left="50"/>
+            </padding>
+
+            <!-- Page Header -->
+            <HBox alignment="CENTER_LEFT" spacing="20">
+
+                <VBox spacing="5" HBox.hgrow="ALWAYS">
+                    <Label text="Inbox" styleClass="page-heading"/>
+                    <Label text="Stay updated with your project team"
+                           styleClass="page-subheading"/>
+                </VBox>
+
+                <Button fx:id="composeBtn"
+                        text="+ Compose Mail"
+                        styleClass="compose-btn-modern"
+                        onAction="#openCompose"/>
+
+            </HBox>
+
+            <!-- Search Bar -->
+            <StackPane styleClass="search-container">
+
+                <TextField fx:id="searchField"
+                           promptText="Search messages by subject or sender..."
+                           styleClass="search-field"
+                           onKeyPressed="#handleSearchEnter"/>
+
+                <Button fx:id="searchBtn"
+                        text="🔍"
+                        styleClass="search-icon-btn"
+                        StackPane.alignment="CENTER_RIGHT"
+                        onAction="#executeSearch"/>
+
+            </StackPane>
+
+            <!-- Mail List -->
+            <ScrollPane fitToWidth="true"
+                        hbarPolicy="NEVER"
+                        vbarPolicy="AS_NEEDED"
+                        styleClass="modern-scroll-pane"
+                        VBox.vgrow="ALWAYS">
+                <content>
+                    <VBox fx:id="mailContainer"
+                          spacing="15"
+                          styleClass="mail-list-container"
+                          fillWidth="true"/>
+                </content>
+            </ScrollPane>
+        </VBox>
+
+    </center>
+
+</BorderPane>

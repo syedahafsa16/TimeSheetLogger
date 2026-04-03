@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="controller.ManageProjectsController"
+            stylesheets="@/css/projects.css"
+            styleClass="root">
+
+    <!-- ================= HEADER ================= -->
+
+    <top>
+        <HBox alignment="CENTER_LEFT"
+              spacing="20"
+              styleClass="header-container">
+
+            <Label text="Manage Projects"
+                   styleClass="header-title"/>
+
+            <Pane HBox.hgrow="ALWAYS"/>
+
+        </HBox>
+    </top>
+
+    <!-- ================= CONTENT ================= -->
+
+    <center>
+        <ScrollPane fitToWidth="true"
+                    hbarPolicy="NEVER"
+                    styleClass="scroll-pane">
+
+            <VBox fx:id="projectsContainer"
+                  spacing="30"
+                  styleClass="projects-container">
+
+                <!-- SAMPLE PROJECT CARD (Will be removed later when DB connected) -->
+
+                <VBox spacing="15"
+                      styleClass="project-card">
+
+                    <HBox alignment="CENTER_LEFT">
+
+                        <Label text="Employee Management System"
+                               styleClass="project-title"/>
+
+                        <Pane HBox.hgrow="ALWAYS"/>
+
+                        <Label text="In Progress"
+                               styleClass="status-badge"/>
+                    </HBox>
+
+                    <Label text="A complete system to manage employees, attendance tracking and payroll features."
+                           wrapText="true"
+                           styleClass="project-description"/>
+
+                    <HBox spacing="20">
+                        <Label text="Start: 01 Jan 2026"
+                               styleClass="project-date"/>
+                        <Label text="End: 30 Mar 2026"
+                               styleClass="project-date"/>
+                    </HBox>
+
+                    <HBox spacing="15" alignment="CENTER_RIGHT">
+                        <Button text="Edit"
+                                styleClass="edit-btn"/>
+                        <Button text="Delete"
+                                styleClass="delete-btn"/>
+                    </HBox>
+
+                </VBox>
+
+            </VBox>
+
+        </ScrollPane>
+    </center>
+
+</BorderPane>

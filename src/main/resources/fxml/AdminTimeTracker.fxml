@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox xmlns="http://javafx.com/javafx/17"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="controller.AdminTimeTrackerController"
+      spacing="20"
+      styleClass="root"
+      stylesheets="@/css/admintimetracker.css">
+
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <HBox alignment="CENTER_LEFT" spacing="10">
+        <Label text="Admin Time Tracker" styleClass="title"/>
+        <Region HBox.hgrow="ALWAYS"/>
+        <Button text="Export Excel" onAction="#exportToCSV" styleClass="excel-btn"/>
+        <Button text="Refresh" onAction="#refreshData" styleClass="refresh-btn"/>
+    </HBox>
+
+    <HBox spacing="25" alignment="CENTER">
+        <VBox styleClass="stat-card">
+            <Label text="Total Users"/>
+            <Label fx:id="totalUsersLabel" styleClass="stat-number"/>
+        </VBox>
+        <VBox styleClass="stat-card">
+            <Label text="Active Today"/>
+            <Label fx:id="activeTodayLabel" styleClass="stat-number"/>
+        </VBox>
+        <VBox styleClass="stat-card">
+            <Label text="Total Hours"/>
+            <Label fx:id="totalHoursLabel" styleClass="stat-number"/>
+        </VBox>
+    </HBox>
+
+    <HBox spacing="10" alignment="CENTER_LEFT">
+        <TextField fx:id="searchField"
+                   promptText="Search Employee ID or Name"
+                   HBox.hgrow="ALWAYS"
+                   prefHeight="35"/>
+        <DatePicker fx:id="dateFilter" prefWidth="200" prefHeight="35"/>
+        <Button text="Apply" onAction="#applyFilter" styleClass="filter-btn" prefHeight="35" prefWidth="100"/>
+    </HBox>
+
+    <TableView fx:id="timeTable" VBox.vgrow="ALWAYS">
+        <columnResizePolicy>
+            <TableView fx:constant="CONSTRAINED_RESIZE_POLICY"/>
+        </columnResizePolicy>
+        <columns>
+            <TableColumn fx:id="colEmpId" text="Employee ID"/>
+            <TableColumn fx:id="colName" text="Employee Name"/>
+            <TableColumn fx:id="colDate" text="Date"/>
+            <TableColumn fx:id="colCheckIn" text="Check In"/>
+            <TableColumn fx:id="colCheckOut" text="Check Out"/>
+            <TableColumn fx:id="colDuration" text="Duration"/>
+        </columns>
+    </TableView>
+
+</VBox>

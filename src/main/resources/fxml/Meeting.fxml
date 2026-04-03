@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.web.WebView?>
+<?import javafx.geometry.Insets?>
+
+<StackPane fx:id="meetingRoot" xmlns:fx="http://javafx.com/fxml/1"
+           fx:controller="controller.MeetingController"
+           style="-fx-background-color: #f4f4f4;">
+
+    <VBox fx:id="joinArea" alignment="CENTER" spacing="30">
+        <Label text="Video Conference" style="-fx-font-size: 35px; -fx-font-weight: bold; -fx-text-fill: #61345E;" />
+
+        <VBox alignment="CENTER" spacing="10" maxWidth="450">
+            <TextField fx:id="roomNameField" promptText="Enter Room Name"
+                       style="-fx-background-radius: 30; -fx-pref-height: 60; -fx-font-size: 18; -fx-padding: 0 25 0 25;" />
+            <Label text="Tip: Use a unique name for your meeting" style="-fx-text-fill: gray;" />
+        </VBox>
+
+        <Button text="Start Meeting" onAction="#handleLaunchMeeting"
+                style="-fx-background-color: #ffb300; -fx-text-fill: black; -fx-font-weight: bold; -fx-font-size: 18; -fx-background-radius: 30; -fx-pref-height: 60; -fx-pref-width: 250; -fx-cursor: hand;" />
+    </VBox>
+
+    <VBox fx:id="videoArea" visible="false" managed="false">
+        <HBox alignment="CENTER_RIGHT" style="-fx-background-color: #3a2147; -fx-padding: 10;">
+            <Button text="End Call" onAction="#handleLeaveMeeting"
+                    style="-fx-background-color: #ff4444; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 10; -fx-cursor: hand;" />
+        </HBox>
+        <WebView fx:id="meetingWebView" VBox.vgrow="ALWAYS" />
+    </VBox>
+
+</StackPane>

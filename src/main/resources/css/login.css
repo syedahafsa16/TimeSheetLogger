@@ -1,0 +1,65 @@
+.right-pane {
+    -fx-background-color: #61345E;
+}
+
+.login-image-pane {
+    -fx-background-image: url("../images/login_left.jpeg");
+    -fx-background-repeat: no-repeat;
+    -fx-background-size: cover;
+    /* This lifts the image up so the bottom detail is visible */
+    -fx-background-position: center bottom 50px;
+}
+
+/* SLEEK CIRCULAR BACK BUTTON */
+.back-button {
+    -fx-background-color: rgba(255, 255, 255, 0.15); /* Transparent glass look */
+    -fx-text-fill: white;
+    -fx-background-radius: 50;
+    -fx-min-width: 60px;
+    -fx-min-height: 60px;
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}
+
+.back-button:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.3);
+    -fx-scale-x: 1.1;
+    -fx-scale-y: 1.1;
+}
+
+.title {
+    -fx-text-fill: white;
+    -fx-font-size: 55px;
+    -fx-font-weight: bold;
+}
+
+.login-input {
+    -fx-background-color: #f4f4f4;
+    -fx-background-radius: 40px;
+    -fx-background-insets: 0;
+    -fx-border-color: transparent;
+    -fx-padding: 0 35 0 35;
+    -fx-font-size: 20px;
+    -fx-pref-height: 70px;
+    -fx-pref-width: 500px;
+    -fx-text-fill: #333333;
+}
+
+.login-input:focused {
+    -fx-background-color: white;
+    -fx-border-color: #ffb300;
+    -fx-border-width: 3px;
+    -fx-border-radius: 40px;
+}
+
+.primary-btn {
+    -fx-background-color: #ffb300;
+    -fx-text-fill: black;
+    -fx-font-weight: bold;
+    -fx-font-size: 20px;
+    -fx-pref-height: 70px;
+    -fx-pref-width: 240px;
+    -fx-background-radius: 40px;
+    -fx-cursor: hand;
+}

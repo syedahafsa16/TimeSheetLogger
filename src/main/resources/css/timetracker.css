@@ -1,0 +1,58 @@
+/* --- Exact TSL Button Style (Purple with White Bold Text) --- */
+/*.punch-button-purple {
+/*    -fx-background-color: #61345E;
+/*    -fx-font-size: 15px;
+/*   -fx-padding: 10 35;
+/*    -fx-cursor: hand;
+/*    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.2), 5, 0, 0, 2);
+/*}
+/*
+/*.punch-button-purple:hover {
+/*    -fx-background-color: #7a4276; /* Slightly lighter purple on hover */
+/*}
+/*
+/*.punch-button-purple:pressed {
+/*    -fx-background-color: #4a2748;
+/*    -fx-translate-y: 0;
+/*}
+
+/* --- Expanded TableView Styling --- */
+.premium-table {
+    -fx-background-color: white;
+    -fx-background-radius: 10;
+    -fx-border-color: #dcdcdc;
+    -fx-border-radius: 10;
+}
+
+.premium-table .column-header-background,
+.premium-table .column-header {
+    -fx-background-color: #61345E;
+}
+
+.premium-table .column-header {
+    -fx-size: 55; /* Increased Column Header Height */
+    -fx-border-color: #7a4276;
+    -fx-border-width: 0 1 0 0;
+}
+
+.premium-table .column-header .label {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 15px;
+}
+
+.premium-table .table-row-cell {
+    -fx-background-color: white;
+    -fx-border-color: #f0f0f0;
+    -fx-border-width: 0 0 1 0;
+    -fx-cell-size: 60; /* Increased Row/Column Height for content */
+}
+
+.premium-table .table-row-cell:hover {
+    -fx-background-color: #f8f4f8;
+}
+
+.premium-table .table-cell {
+    -fx-alignment: CENTER;
+    -fx-font-size: 14px;
+}

@@ -1,0 +1,32 @@
+#reportsRoot { -fx-font-family: "Segoe UI", Arial, sans-serif; }
+
+.stat-card {
+    -fx-background-color: white; -fx-background-radius: 16;
+    -fx-padding: 20 25; -fx-spacing: 5;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.05), 10, 0, 0, 5);
+}
+.stat-label { -fx-text-fill: #61345E; -fx-font-size: 16px; -fx-font-weight: bold; }
+.stat-value { -fx-text-fill: #2C2C2E; -fx-font-size: 38px; -fx-font-weight: 800; }
+
+/* --- BAR CHART FIXES --- */
+.chart-bar, .series0.chart-bar, .default-color0.chart-bar {
+    -fx-bar-fill: #61345E !important;
+}
+.axis-label {
+    -fx-text-fill: #61345E !important;
+    -fx-font-size: 16px !important;
+    -fx-font-weight: bold !important;
+}
+.axis {
+    -fx-tick-label-fill: #333333;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+/* --- PIE CHART 6-COLOR PURPLE PALETTE --- */
+.default-color0 { -fx-pie-color: #4B244A ; }
+.default-color1 { -fx-pie-color: #61345E ; }
+.default-color2 { -fx-pie-color: #8E44AD ; }
+.default-color3 { -fx-pie-color: #A569BD ; }
+.default-color4 { -fx-pie-color: #BB8FCE ; }
+.default-color5 { -fx-pie-color: #D2B4DE ; }

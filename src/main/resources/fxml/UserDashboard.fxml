@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<StackPane fx:id = "rootPane" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.UserDashboardController">
+
+    <BorderPane prefWidth="1000" prefHeight="700">
+        <left>
+            <VBox spacing="10" style="-fx-background-color: #61345E;" prefWidth="250">
+                <padding><Insets top="30" left="15" right="15" bottom="20"/></padding>
+
+                <VBox alignment="CENTER" spacing="10" style="-fx-padding: 0 0 20 0;">
+                    <Label text="👤" style="-fx-font-size: 40px; -fx-text-fill: white;"/>
+                    <Label text="TSL" style="-fx-text-fill: #FFFFFF; -fx-font-size: 30px; -fx-font-weight: bold;"/>
+                    <Separator opacity="0.3" maxWidth="150"/>
+                </VBox>
+
+                <VBox spacing="8" VBox.vgrow="ALWAYS">
+                    <Button fx:id="btnProfile" styleClass="nav-link" text="👤  Profile" onAction="#showProfile" prefWidth="220" />
+                    <Button fx:id="btnTimeTracker" styleClass="nav-link" text="🕒  Time Tracker" onAction="#showTimeTracker" prefWidth="220" />
+                    <Button fx:id="btnReports" styleClass="nav-link" text="📊  Dashboard" onAction="#showReports" prefWidth="220" />
+                    <Button fx:id="btnProjects" styleClass="nav-link" text="📁  Projects" onAction="#showProjects" prefWidth="220" />
+                    <StackPane prefWidth="220">
+                        <Button fx:id="btnInbox"
+                                styleClass="nav-link"
+                                text="📨 Inbox"
+                                onAction="#showInbox"
+                                prefWidth="220" />
+
+                        <Label fx:id="inboxBadge"
+                               text="0"
+                               visible="false"
+                               style="-fx-background-color: red;
+                  -fx-text-fill: white;
+                  -fx-font-size: 11px;
+                  -fx-font-weight: bold;
+                  -fx-padding: 3 6 3 6;
+                  -fx-background-radius: 10;"
+                               StackPane.alignment="TOP_RIGHT"
+                               translateX="-10"
+                               translateY="5"/>
+                    </StackPane>
+                    <Button fx:id="btnMeetings" styleClass="nav-link" text="📹  Meetings" onAction="#showMeetings" prefWidth="220" />
+                    <Button fx:id="btnSettings" styleClass="nav-link" text="⚙️  Settings" onAction="#showSettings" prefWidth="220" />
+                </VBox>
+
+                <Button fx:id="btnAbout" styleClass="nav-link" text="ℹ️  About TSL" onAction="#showAbout" prefWidth="220">
+                    <VBox.margin><Insets bottom="10"/></VBox.margin>
+                </Button>
+                <Button text="🚪 Logout" onAction="#handleLogout" prefWidth="220" style="-fx-background-color: red; -fx-text-fill: white; -fx-font-weight: bold;"/>
+            </VBox>
+        </left>
+
+        <center>
+            <ScrollPane fx:id="scrollPane" fitToWidth="true" fitToHeight="true"
+                        style="-fx-background-color: transparent; -fx-background: transparent;">
+
+                <VBox fx:id="mainContent"
+                      spacing="30"
+                      alignment="CENTER"
+                      style="-fx-background-color: #f4f4f4;"
+                      minHeight="${scrollPane.viewportBounds.height}">
+
+                    <padding><Insets top="20" bottom="20" left="20" right="20"/></padding>
+<!--                    <Label text="Welcome to TSL Logger" style="-fx-font-size: 26px; -fx-font-weight: bold;"/>-->
+<!--                    <Label fx:id="timerLabel" text="00:00:00" style="-fx-font-size: 50px; -fx-text-fill: #61345E;"/>-->
+<!--                    <Button fx:id="timerButton" text="Start Timer" onAction="#handleTimer" style="-fx-background-color: #FFD700; -fx-padding: 10 30; -fx-background-radius: 20; -fx-font-weight: bold;" />-->
+                </VBox>
+            </ScrollPane>
+        </center>
+    </BorderPane>
+
+    <Button fx:id="aiAssistantBtn" text="?" onAction="#handleAIAssistant"
+            style="-fx-background-color: #FFD700; -fx-background-radius: 50; -fx-min-width: 50; -fx-min-height: 50; -fx-font-size: 20px; -fx-font-weight: bold; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 10, 0, 0, 5);"
+            StackPane.alignment="BOTTOM_RIGHT">
+        <StackPane.margin>
+            <Insets bottom="30.0" right="30.0" />
+        </StackPane.margin>
+        <tooltip>
+            <Tooltip text="Need help? Click for AI Assistant"
+                     style="-fx-font-size: 14px; -fx-background-color: #34495e; -fx-text-fill: white;" />
+        </tooltip>
+    </Button>
+
+</StackPane>

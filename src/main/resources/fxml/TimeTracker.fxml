@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.shape.Circle?>
+
+<VBox alignment="TOP_CENTER" spacing="20" stylesheets="@/css/timetracker.css" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.TimeTrackerController">
+    <padding><Insets top="20" right="40" bottom="20" left="40"/></padding>
+
+    <HBox alignment="CENTER_LEFT">
+        <Label text="Time Tracker" style="-fx-font-size: 30px; -fx-font-weight: bold; -fx-text-fill: #61345E;"/>
+        <Region HBox.hgrow="ALWAYS" />
+        <Label fx:id="dateLabel" style="-fx-text-fill: #888; -fx-font-size: 15px;"/>
+    </HBox>
+
+    <HBox spacing="30" alignment="CENTER">
+        <VBox spacing="15" alignment="CENTER" prefWidth="450" style="-fx-background-color: white; -fx-background-radius: 20; -fx-padding: 30; -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.1), 10, 0, 0, 5);">
+            <StackPane>
+                <Circle radius="100" stroke="#f4f4f4" strokeWidth="10" fill="transparent"/>
+                <VBox alignment="CENTER">
+                    <Label fx:id="bigTimerLabel" text="00:00:00" style="-fx-font-size: 42px; -fx-font-weight: bold; -fx-text-fill: #61345E;"/>
+                    <Label fx:id="statusLabel" text="Ready to Work" style="-fx-text-fill: #aaa; -fx-font-size: 14px;"/>
+                </VBox>
+            </StackPane>
+            <ComboBox fx:id="projectComboBox" promptText="Select Project"
+                      style="-fx-background-radius: 10; -fx-padding: 5; -fx-pref-width: 200;" />
+            <Button fx:id="btnPunch" text="Punch In" onAction="#handlePunch"  styleClass="punch-button-purple"/>
+        </VBox>
+
+        <VBox spacing="20" prefWidth="320" alignment="CENTER_LEFT" style="-fx-background-color: white; -fx-background-radius: 20; -fx-padding: 30; -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.1), 10, 0, 0, 5);">
+            <Label text="Today's Summary" style="-fx-font-weight: bold; -fx-text-fill: #61345E; -fx-font-size: 18px;"/>
+            <Separator/>
+            <VBox spacing="12">
+                <HBox spacing="10">
+                    <Label text="Total Hours:" style="-fx-text-fill: #777;"/>
+                    <Label fx:id="totalHoursToday" text="0 hrs 0 mins" style="-fx-font-weight: bold; -fx-text-fill: #61345E;"/>
+                </HBox>
+                <HBox spacing="10">
+                    <Label text="Last Punch:" style="-fx-text-fill: #777;"/>
+                    <Label fx:id="lastPunchLabel" text="--:--" style="-fx-font-weight: bold; -fx-text-fill: #61345E;"/>
+                </HBox>
+            </VBox>
+        </VBox>
+    </HBox>
+
+    <VBox spacing="10" VBox.vgrow="ALWAYS" maxWidth="1100">
+        <Label text="Recent Activity" style="-fx-font-size: 22px; -fx-font-weight: bold; -fx-text-fill: #61345E;"/>
+        <TableView fx:id="timeTable" VBox.vgrow="ALWAYS" styleClass="premium-table">
+            <columns>
+                <TableColumn fx:id="colDate" text="Date" />
+                <TableColumn fx:id="colCheckIn" text="Check In" />
+                <TableColumn fx:id="colCheckOut" text="Check Out" />
+                <TableColumn fx:id="colDuration" text="Duration" />
+            </columns>
+            <columnResizePolicy>
+                <TableView fx:constant="CONSTRAINED_RESIZE_POLICY" />
+            </columnResizePolicy>
+        </TableView>
+    </VBox>
+</VBox>

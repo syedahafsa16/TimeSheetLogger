@@ -1,0 +1,62 @@
+/* Monochromatic Lavender & Plum Palette */
+
+/* 1. Deep Plum (Strongest Contrast) */
+.default-color0.chart-bar, .default-color0.chart-legend-item-symbol {
+    -fx-bar-fill: #734F96; -fx-background-color: #734F96;
+}
+
+/* 2. Rich Lilac (Medium Tone) */
+.default-color1.chart-bar, .default-color1.chart-legend-item-symbol {
+    -fx-bar-fill: #B666D2; -fx-background-color: #B666D2;
+}
+
+/* 3. Orchid (Bright Tone) */
+.default-color2.chart-bar, .default-color2.chart-legend-item-symbol {
+    -fx-bar-fill: #DA70D6; -fx-background-color: #DA70D6;
+}
+
+/* 4. Soft Lavender (Light Tone) */
+.default-color3.chart-bar, .default-color3.chart-legend-item-symbol {
+    -fx-bar-fill: #D6A2E8; -fx-background-color: #D6A2E8;
+}
+
+/* 5. Thistle (Paler Tone - Good for "Other" or small projects) */
+.default-color4.chart-bar, .default-color4.chart-legend-item-symbol {
+    -fx-bar-fill: #D8BFD8; -fx-background-color: #D8BFD8;
+}
+
+.axis-label {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #61345E; /* Matches your sidebar and header */
+}
+/* Make Table Headings match the "Daily Work Breakdown" style */
+.table-view .table-cell {
+    -fx-font-size: 18px;
+    -fx-text-fill: #2d3436;
+    -fx-padding: 12px; /* Gives the text some breathing room */
+}
+.table-view .column-header .label {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #61345E;
+}
+
+
+/* Ensure the chart axes are also bold and clear */
+.axis {
+    -fx-tick-label-font-size: 14px;
+    -fx-tick-label-fill: #4b4b4b;
+}
+.save-button {
+    -fx-background-color: #734F96;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-padding: 8 15;
+    -fx-background-radius: 5;
+    -fx-cursor: hand;
+}
+
+.save-button:hover {
+    -fx-background-color: #B666D2; /* Glows lighter when you hover over it */
+}
